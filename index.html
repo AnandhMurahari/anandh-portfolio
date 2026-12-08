@@ -1,691 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Anandh Murahari | Data Analyst Portfolio</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anandh Murahari | Power BI Developer &amp; Data Analyst Portfolio</title>
+<meta name="description" content="Power BI Developer with 5+ years of experience in Power BI, DAX, SQL, advanced Excel, dashboards and data analysis. Based in Hyderabad, India.">
+<style>
+:root{--bg:#ffffff;--card:#f4f7fb;--text:#1a2433;--muted:#5b6b80;--accent:#1F4E79;--accent2:#2f80c9;--border:#dbe3ee}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1621;--card:#18212f;--text:#e8eef6;--muted:#9fb0c4;--accent:#6db3f2;--accent2:#4a9be0;--border:#27354a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent2)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+nav{max-width:1000px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+nav strong{color:var(--accent)}
+nav div a{margin-left:14px;text-decoration:none;color:var(--text);font-size:.95rem}
+section{max-width:1000px;margin:auto;padding:44px 20px}
+h1{font-size:2.3rem;margin:0 0 6px;color:var(--accent)}
+h2{font-size:1.6rem;color:var(--accent);border-bottom:2px solid var(--border);padding-bottom:6px;margin-top:0}
+h3{margin:0 0 4px}
+.hero{padding-top:56px}
+.role{font-size:1.15rem;font-weight:600;margin:0 0 10px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;margin:8px 8px 0 0;font-weight:600}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+@media (prefers-color-scheme:dark){.btn{color:#0f1621}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+.tags span{display:inline-block;background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:2px 11px;margin:3px 4px 3px 0;font-size:.88rem}
+.meta{color:var(--muted);font-size:.92rem;margin:0 0 8px}
+ul{padding-left:20px;margin:8px 0 0}
+li{margin-bottom:4px}
+.proj img{width:100%;height:auto;border-radius:8px;border:1px solid var(--border);margin-bottom:10px}
+.proj .tools{font-size:.9rem;color:var(--muted);margin:0 0 6px}
+footer{text-align:center;color:var(--muted);padding:24px 20px;border-top:1px solid var(--border);font-size:.9rem}
+</style>
 </head>
-
-
 <body>
-
-
-    <!-- ================= HEADER ================= -->
-
-    <header>
-
-        <nav>
-
-            <h2>Anandh Murahari</h2>
-
-            <ul>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#experience">Experience</a>
-                </li>
-
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
-        </nav>
-
-
-        <!-- ================= HERO ================= -->
-
-        <div class="hero">
-
-            <h1>
-                Hi, I'm <span>Anandh Murahari</span>
-            </h1>
-
-
-            <h3>
-                Data Analyst | MIS Analyst | Data Entry Specialist | Content Review Analyst
-            </h3>
-
-
-            <p>
-
-                Passionate about transforming data into actionable insights using
-                Excel, SQL, Power BI, reporting, data quality and business analysis.
-
-            </p>
-
-
-            <a href="resume.pdf" class="btn">
-
-                <i class="fa-solid fa-download"></i>
-
-                Download Resume
-
-            </a>
-
-        </div>
-
-    </header>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about">
-
-        <h2>About Me</h2>
-
-
-        <p>
-
-            Detail-oriented Data Analyst with a Bachelor of Science in Computer Science.
-            Experienced in dashboard development, MIS reporting, data cleaning,
-            data validation, content review and business analysis. Skilled in
-            Microsoft Excel, SQL, Power BI, Google Sheets and data entry, with a
-            strong focus on accuracy, reporting and actionable business insights.
-
-        </p>
-
-    </section>
-
-
-    <!-- ================= SKILLS ================= -->
-
-    <section id="skills">
-
-        <h2>Skills</h2>
-
-
-        <div class="grid">
-
-
-            <!-- DATA ANALYST -->
-
-            <div class="card">
-
-                <i class="fa-solid fa-chart-line"></i>
-
-                <h3>
-                    Data Analyst
-                </h3>
-
-                <p>
-
-                    Microsoft Excel | SQL | MySQL |
-                    Power BI | Data Cleaning |
-                    Data Analysis | Data Visualization |
-                    Dashboard Development | KPIs |
-                    Business Insights
-
-                </p>
-
-            </div>
-
-
-            <!-- MIS ANALYST -->
-
-            <div class="card">
-
-                <i class="fa-solid fa-file-invoice"></i>
-
-                <h3>
-                    MIS Analyst
-                </h3>
-
-                <p>
-
-                    MIS Reporting | Excel Dashboards |
-                    KPI Tracking | Data Consolidation |
-                    Data Validation | Performance Reports |
-                    Trend Analysis | Variance Analysis |
-                    Management Reporting
-
-                </p>
-
-            </div>
-
-
-            <!-- DATA ENTRY -->
-
-            <div class="card">
-
-                <i class="fa-solid fa-keyboard"></i>
-
-                <h3>
-                    Data Entry
-                </h3>
-
-                <p>
-
-                    Data Entry | Data Validation |
-                    Data Verification | Data Cleansing |
-                    Data Formatting | Excel |
-                    Google Sheets | Document Processing |
-                    Accuracy & Quality Control
-
-                </p>
-
-            </div>
-
-
-            <!-- CONTENT REVIEW -->
-
-            <div class="card">
-
-                <i class="fa-solid fa-magnifying-glass-check"></i>
-
-                <h3>
-                    Content Review
-                </h3>
-
-                <p>
-
-                    Content Review | Quality Assurance |
-                    Data Annotation | Data Labeling |
-                    Quality Checks | Accuracy Validation |
-                    Policy Compliance | Error Identification |
-                    Issue Reporting
-
-                </p>
-
-            </div>
-
-
-            <!-- JIRA & SCRUM -->
-
-            <div class="card">
-
-                <i class="fa-brands fa-jira"></i>
-
-                <h3>
-                    Jira & Scrum Coordinator
-                </h3>
-
-                <p>
-
-                    Jira | Agile | Scrum |
-                    Sprint Planning | Backlog Management |
-                    User Stories | Issue Tracking |
-                    Kanban | Jira Dashboards |
-                    Team Coordination | Progress Reporting
-
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= EXPERIENCE ================= -->
-
-    <section id="experience">
-
-        <h2>
-            Experience
-        </h2>
-
-
-        <div class="timeline">
-
-
-            <!-- BUSINESS ANALYST -->
-
-            <div class="item">
-
-                <h3>
-                    Business Analyst - Turing
-                </h3>
-
-                <p>
-                    2025 - Present
-                </p>
-
-
-                <ul>
-
-                    <li>
-                        Business Requirement Analysis
-                    </li>
-
-                    <li>
-                        Reporting & Documentation
-                    </li>
-
-                    <li>
-                        Data Analysis
-                    </li>
-
-                    <li>
-                        Data Quality & Validation
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-            <!-- CONTENT QUALITY ANALYST -->
-
-            <div class="item">
-
-                <h3>
-                    Content Quality Analyst - CrowdGen
-                </h3>
-
-                <p>
-                    2021 - Present
-                </p>
-
-
-                <ul>
-
-                    <li>
-                        AI Dataset Labelling
-                    </li>
-
-                    <li>
-                        Content Review
-                    </li>
-
-                    <li>
-                        Quality Assurance
-                    </li>
-
-                    <li>
-                        Accuracy Validation
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects">
-
-        <h2>
-            Projects
-        </h2>
-
-
-        <div class="grid">
-
-
-            <!-- ================================================= -->
-            <!-- PROJECT 1 - CHOCOLATE SALES -->
-            <!-- ================================================= -->
-
-            <div class="project">
-
-                <img src="assets/excel-dashboard.png"
-                    alt="Chocolate Sales Analysis Excel Dashboard">
-
-
-                <h3>
-                    Chocolate Sales Analysis - Excel
-                </h3>
-
-
-                <p>
-
-                    Interactive Excel dashboard using Pivot Tables,
-                    Charts and Slicers to analyze sales performance,
-                    product trends and business insights.
-
-                </p>
-
-
-                <div class="project-buttons">
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="chocolate_sales.xlsx"
-                        target="_blank"
-                        class="view-btn">
-
-                        <i class="fa-solid fa-eye"></i>
-
-                        View Project
-
-                    </a>
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="chocolate_sales.xlsx"
-                        download
-                        class="download-btn">
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Download
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- ================================================= -->
-            <!-- PROJECT 2 - META AI POWER BI -->
-            <!-- ================================================= -->
-
-            <div class="project">
-
-                <img src="assets/powerbi-dashboard.png"
-                    alt="Meta AI Ad Performance Power BI Dashboard">
-
-
-                <h3>
-                    Meta AI Ad Performance Analysis - Power BI
-                </h3>
-
-
-                <p>
-
-                    Power BI dashboard analyzing advertising campaign
-                    performance using KPIs, interactive visualizations,
-                    DAX measures and business performance metrics.
-
-                </p>
-
-
-                <div class="project-buttons">
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="meta_ai_ad_performance.pbix"
-                        target="_blank"
-                        class="view-btn">
-
-                        <i class="fa-solid fa-eye"></i>
-
-                        View Project
-
-                    </a>
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="meta_ai_ad_performance.pbix"
-                        download
-                        class="download-btn">
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Download
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- ================================================= -->
-            <!-- PROJECT 3 - PIZZA SALES SQL -->
-            <!-- NO BUTTONS -->
-            <!-- ================================================= -->
-
-            <div class="project">
-
-                <img src="assets/sql-project.png"
-                    alt="Pizza Sales Analysis MySQL">
-
-
-                <h3>
-                    Pizza Sales Analysis - MySQL
-                </h3>
-
-
-                <p>
-
-                    Business insights using SQL Joins,
-                    Window Functions, Aggregations and
-                    sales performance analysis.
-
-                </p>
-
-                <!-- NO VIEW/DOWNLOAD BUTTONS -->
-
-            </div>
-
-
-
-            <!-- ================================================= -->
-            <!-- PROJECT 4 - SALES PROFIT CUSTOMER -->
-            <!-- ================================================= -->
-
-            <div class="project">
-
-                <img src="assets/sales-profit-dashboard.png"
-                    alt="Sales Profit and Customer Metrics Dashboard">
-
-
-                <h3>
-                    Sales, Profit & Customer Metrics - Excel
-                </h3>
-
-
-                <p>
-
-                    Interactive Excel dashboard analyzing sales,
-                    profit, customer metrics, regional performance,
-                    targets and customer satisfaction using
-                    Pivot Tables, KPIs and visualizations.
-
-                </p>
-
-
-                <div class="project-buttons">
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="sales_profit_customer_metrics.xlsx"
-                        target="_blank"
-                        class="view-btn">
-
-                        <i class="fa-solid fa-eye"></i>
-
-                        View Project
-
-                    </a>
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="sales_profit_customer_metrics.xlsx"
-                        download
-                        class="download-btn">
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Download
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- ================================================= -->
-            <!-- PROJECT 5 - BLINKIT -->
-            <!-- ================================================= -->
-
-            <div class="project">
-
-                <img src="assets/blinkit-dashboard.png"
-                    alt="Blinkit Data Analysis Excel Dashboard">
-
-
-                <h3>
-                    Blinkit Data Analysis - Excel
-                </h3>
-
-
-                <p>
-
-                    Excel-based Blinkit data analysis project using
-                    sales data, customer information, product performance,
-                    business metrics and dashboard visualizations to
-                    identify trends and generate actionable insights.
-
-                </p>
-
-
-                <div class="project-buttons">
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="blinkit_data.xlsx"
-                        target="_blank"
-                        class="view-btn">
-
-                        <i class="fa-solid fa-eye"></i>
-
-                        View Project
-
-                    </a>
-
-
-                    <!-- UPDATED FILE NAME -->
-
-                    <a href="blinkit_data.xlsx"
-                        download
-                        class="download-btn">
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Download
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section id="contact">
-
-        <h2>
-            Contact
-        </h2>
-
-
-        <p>
-
-            <i class="fa-solid fa-envelope"></i>
-
-            anandhmurahari221@gmail.com
-
-        </p>
-
-
-        <p>
-
-            <i class="fa-solid fa-phone"></i>
-
-            +91 8121788976
-
-        </p>
-
-
-        <p>
-
-            <i class="fa-brands fa-linkedin"></i>
-
-
-            <a href="https://www.linkedin.com/in/anandh-m-5616562ba"
-                target="_blank">
-
-                LinkedIn Profile
-
-            </a>
-
-        </p>
-
-
-    </section>
-
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <p>
-
-            © 2026 Anandh Murahari | Data Analyst Portfolio
-
-        </p>
-
-    </footer>
-
-
-
-    <!-- JavaScript -->
-
-    <script src="script.js"></script>
-
-
+<header><nav><strong>Anandh Murahari</strong>
+<div><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+
+<section class="hero" id="home">
+<h1>Hi, I'm Anandh Murahari</h1>
+<p class="role">Power BI Developer | Data Analyst</p>
+<p>5+ years of experience building interactive Power BI dashboards and turning data into business insights with Power BI, DAX, SQL and advanced Excel.</p>
+<a class="btn" href="resume.pdf">Download Resume</a><a class="btn alt" href="#contact">Contact Me</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Power BI Developer with 5+ years of experience in business intelligence, dashboard development, data modelling, DAX, Power Query, SQL and advanced Excel. I turn raw data into interactive dashboards and KPI reports that support business decisions, with a strong focus on data accuracy, validation, MIS reporting and report automation. I hold a B.Sc. in Computer Science.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Power BI</h3><div class="tags"><span>Data Modelling</span><span>DAX</span><span>Power Query</span><span>Interactive Dashboards</span><span>KPI Reporting</span><span>Power BI Service</span><span>Scheduled Refresh</span></div></div>
+<div class="card"><h3>SQL</h3><div class="tags"><span>Joins</span><span>Subqueries</span><span>Window Functions</span><span>CTEs</span><span>Aggregations</span><span>MySQL</span></div></div>
+<div class="card"><h3>Advanced Excel</h3><div class="tags"><span>Pivot Tables</span><span>Pivot Charts</span><span>XLOOKUP</span><span>VLOOKUP</span><span>INDEX-MATCH</span><span>SUMIFS</span><span>COUNTIFS</span><span>Excel Dashboards</span></div></div>
+<div class="card"><h3>Data Analysis</h3><div class="tags"><span>Data Cleaning</span><span>Data Transformation</span><span>Data Validation</span><span>EDA</span><span>Data Visualization</span><span>Trend Analysis</span></div></div>
+<div class="card"><h3>Reporting</h3><div class="tags"><span>MIS Reporting</span><span>Business Intelligence</span><span>KPI Tracking</span><span>Performance Reporting</span><span>Report Automation</span></div></div>
+<div class="card"><h3>Tools</h3><div class="tags"><span>Jira</span><span>Agile</span><span>Scrum</span><span>Google Sheets</span><span>Microsoft Office</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="card" style="margin-bottom:16px">
+<h3>Power BI Developer – TM IT Services, Hyderabad</h3>
+<p class="meta">April 2021 – Present</p>
+<ul>
+<li>Design and develop interactive Power BI dashboards and reports for business and management teams.</li>
+<li>Build data models and write DAX measures to track KPIs and business performance.</li>
+<li>Clean, transform and combine data from multiple sources using Power Query.</li>
+<li>Write SQL queries with joins, subqueries and window functions to extract and validate data.</li>
+<li>Create advanced Excel reports using Pivot Tables, XLOOKUP and SUMIFS for daily, weekly and monthly MIS reporting.</li>
+<li>Publish reports to Power BI Service and manage scheduled data refreshes.</li>
+<li>Maintain data accuracy, report documentation and consistent reporting standards.</li>
+</ul></div>
+<div class="card">
+<h3>Data Analyst (Freelance) – CrowdGen AI</h3>
+<p class="meta">2019 – 2021</p>
+<ul>
+<li>Analyzed and validated large datasets with high accuracy.</li>
+<li>Performed data cleaning, quality checks and error identification.</li>
+<li>Prepared reports and documented findings for stakeholders.</li>
+<li>Maintained quality standards and reporting consistency across projects.</li>
+</ul></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card proj"><img src="assets/powerbi-dashboard.png" alt="Meta AI Ad Performance Power BI Dashboard">
+<h3>Meta AI Ad Performance Analysis</h3><p class="tools">Tools: Power BI, DAX, Power Query</p>
+<ul><li>Built an interactive dashboard to track ad performance KPIs such as impressions, clicks, CTR and spend.</li><li>Used DAX measures and slicers so users can compare campaigns and find top and low performers quickly.</li></ul>
+<p><a href="meta_ai_ad_performance.pbix">View Project</a> | <a href="meta_ai_ad_performance.pbix" download>Download</a></p></div>
+
+<div class="card proj"><img src="assets/sql-project.png" alt="Pizza Sales Analysis MySQL">
+<h3>Pizza Sales Analysis</h3><p class="tools">Tools: MySQL, SQL</p>
+<ul><li>Wrote SQL queries using joins, subqueries, aggregations and window functions to analyze orders and revenue.</li><li>Identified best-selling products, peak sales periods and revenue trends to support business decisions.</li></ul></div>
+
+<div class="card proj"><img src="assets/sales-profit-dashboard.png" alt="Sales, Profit and Customer Metrics Excel Dashboard">
+<h3>Sales, Profit &amp; Customer Metrics</h3><p class="tools">Tools: Advanced Excel, Pivot Tables, Dashboards</p>
+<ul><li>Created an Excel dashboard tracking sales, profit and customer KPIs with Pivot Tables, Pivot Charts and slicers.</li><li>Highlighted profitable segments and customer trends for faster management reporting.</li></ul>
+<p><a href="sales_profit_customer_metrics.xlsx">View Project</a> | <a href="sales_profit_customer_metrics.xlsx" download>Download</a></p></div>
+
+<div class="card proj"><img src="assets/excel-dashboard.png" alt="Chocolate Sales Analysis Excel Dashboard">
+<h3>Chocolate Sales Analysis</h3><p class="tools">Tools: Excel, Pivot Tables, XLOOKUP, SUMIFS</p>
+<ul><li>Cleaned and validated raw sales data and summarized it by product, region and sales team.</li><li>Delivered charts and insights that show top-performing products and regions.</li></ul>
+<p><a href="chocolate_sales.xlsx">View Project</a> | <a href="chocolate_sales.xlsx" download>Download</a></p></div>
+
+<div class="card proj"><img src="assets/blinkit-dashboard.png" alt="Blinkit Data Analysis Excel Dashboard">
+<h3>Blinkit Data Analysis</h3><p class="tools">Tools: Excel, Pivot Tables, Conditional Formatting</p>
+<ul><li>Analyzed order and product data to understand sales performance and category trends.</li><li>Built clear summary reports and visuals that turn raw data into actionable insights.</li></ul>
+<p><a href="blinkit_data.xlsx">View Project</a> | <a href="blinkit_data.xlsx" download>Download</a></p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education &amp; Certifications</h2>
+<div class="grid">
+<div class="card"><h3>B.Sc. (Computer Science)</h3><p class="meta">Sri Krishna Devaraya University, Kurnool | 2014 – 2017 | 62%</p></div>
+<div class="card"><h3>Certifications</h3><ul><li>Data Analyst – learntube.ai</li><li>Microsoft Office (Excel, Word, PowerPoint)</li><li>Domestic Data Entry Operator</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:anandhmurahari221@gmail.com">anandhmurahari221@gmail.com</a><br>Phone: <a href="tel:+918121788976">+91 8121788976</a><br>Location: Hyderabad, India<br><a href="https://www.linkedin.com/in/anandh-m-5616562ba">LinkedIn Profile</a></p>
+</section>
+
+<footer>© 2026 Anandh Murahari | Power BI Developer &amp; Data Analyst Portfolio</footer>
 </body>
-
 </html>
